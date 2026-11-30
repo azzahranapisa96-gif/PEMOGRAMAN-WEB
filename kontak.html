@@ -89,8 +89,7 @@
                         <label>tipe kategori klien:</label>
                         <div class="radio-group">
                             <label class="inline-label">
-                                <input type="radio" id="kategori_personal" name="tipe_klien" value="personal" checked>
-                                <label for="kategori_personal">perorangan / UMKM</label>
+                                <input type="radio" id="kategori_personal" name="tipe_klien" value="personal" checked>perorangan / UMKM</label>
                             </label>
                             <label class="inline-label">
                                 <input type="radio" nama="tipe_klien" id="kategori_korporat">perusahaan / Instansi
@@ -103,7 +102,7 @@
                 <br>
                 <!-- Grup2 : Detail Pemesanan Layanan -->
                 <fieldset class="form-fieldset">
-                    <legend>2. Rincian pemesanan jasa didgital</legend>
+                    <legend>3. Rincian pemesanan jasa digital</legend>
                     <div class="form-group">
                         <label for="pilih_paket">Pilih paket layanan (Lihat katalog di halaman produk):<span
                                 class="required">*</span> </label><br>
@@ -117,16 +116,32 @@
                             <required>
                         </select>
                     </div>
+                    <div class="form-group">
+                        <label> link website acuan / Referensi Desain Anda:</label>
+                        <p style="font-size: 0.85rem; color: #666; margin-bottom: 8px;">
+                            Punya contoh website yang anda sukai? Klik tombol tambah jika memiliki lebih dari 1 tautan acuan.
+                        </p>
+
+                        <!--Wadah penampung elemen inputan yang ditambahkan JS-->
+                        <div id="wadah-referensi">
+                            <div class="dynamic-input-row" id="referensi-row-1">
+                                <input type="url" name="referensi_link[]" placeholder="[Link bermasalah akan dihapus]" class="input-dynamic">
+                        </div>
+                        
+                        <!--Tombol pemicu JavaScript tambahInputLink()-->
+                        <button type="button" class="btn-tambah"
+                        onclick="tambahInputLink()">+ Tambah Link Acuan Lain</button>
+                    </div>
 
                     <div class="form-group">
                         <label>Layanan Tambahan (Add-Ons):</label>
                         <div class="checkbox-group">
                             <label class="checbox-item">
-                                <input type="checkbox" name="addons[]" id="addon_seo" value="seo optimization">>Optimasi
+                                <input type="checkbox" name="addons[]" id="addon_seo" value="seo optimization">Optimasi
                                 SEO On-Page (+500.000)
                             </label>
                             <label class="checkbox-item">
-                                <input for="checkbox" name="addons[]" id="addon_express"
+                                <input type="checkbox" name="addons[]" id="addon_express"
                                     value="Express Delivery">Pengerjaan kilat 3 hari (+750.000)
                             </label>
                             <label class="checkbox-item">
@@ -196,6 +211,7 @@
         </div>
 
     </footer>
+    <script src=".//script.js"></script>
 </body>
 
 </html>
